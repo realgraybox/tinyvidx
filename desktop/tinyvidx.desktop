@@ -1,0 +1,18 @@
+[Desktop Entry]
+Type=Application
+Name=tinyvidx
+GenericName=Video Player
+Comment=Small video player around tinyvid: AVI, MP4, WMV and MPEG
+Exec=tinyvidx %F
+Icon=tinyvidx
+Terminal=false
+StartupNotify=false
+StartupWMClass=TinyVidX
+Categories=AudioVideo;Video;Player;
+Keywords=video;film;movie;player;playlist;avi;mp4;wmv;mpeg;tinyvid;
+MimeType=video/x-msvideo;video/avi;video/vnd.avi;video/mp4;video/x-m4v;video/quicktime;video/x-ms-wmv;video/x-ms-asf;application/vnd.ms-asf;video/mpeg;video/dvd;
+Actions=Enqueue;
+
+[Desktop Action Enqueue]
+Name=Add to the playlist
+Exec=tinyvidx -e %F

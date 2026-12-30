@@ -1,0 +1,57 @@
+.TH TINYVIDX 1 2026-12-22 "tinyvidx 0.1.1" "User Commands"
+.SH NAME
+tinyvidx \- small X11 video player window for tinyvid
+.SH SYNOPSIS
+.B tinyvidx
+.RB [ \-c
+.IR rcfile ]
+.RB [ \-d ]
+.RB [ \-e ]
+.RB [ \-f ]
+.RB [ \-n ]
+.RI [ file " | " folder " | " playlist.m3u " ...]"
+.SH DESCRIPTION
+.B tinyvidx
+plays videos with
+.B tinyvid
+(1.1.0 or newer) inside its own window, with a playlist beside the picture and
+controls below. Files, folders and .m3u playlists named become the playlist
+and the first video plays; with none, the last session's playlist comes back.
+If tinyvidx is running on the display already, the files go to it.
+.PP
+In fullscreen the keys, clicks and messages are tinyvid's own. Press
+.B ?
+in the window for the keys.
+.SH OPTIONS
+.TP
+.BI \-c " rcfile"
+Read this settings file.
+.TP
+.B \-d
+Print the settings in effect, as a settings file, and exit.
+.TP
+.B \-e
+Add the files to the playlist without playing them.
+.TP
+.B \-f
+Start in fullscreen.
+.TP
+.B \-n
+Start a new tinyvidx even if one is running.
+.TP
+.BR \-V ", " \-\-version
+Print the version and exit.
+.SH FILES
+.TP
+.I ~/.config/tinyvidx/tinyvidxrc
+Settings (else
+.IR ~/.tinyvidxrc ,
+or the file
+.B TINYVIDXRC
+names).
+.TP
+.I ~/.config/tinyvidx/state.m3u
+The last session: the playlist, volume and the places in videos not seen to
+the end.
+.SH SEE ALSO
+https://github.com/realgraybox/tinyvid

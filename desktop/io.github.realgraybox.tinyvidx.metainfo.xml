@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.realgraybox.tinyvidx</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Zlib</project_license>
+  <name>tinyvidx</name>
+  <summary>Small video player window for tinyvid</summary>
+  <developer id="io.github.realgraybox">
+    <name>M. Glargaard</name>
+  </developer>
+  <description>
+    <p>
+      tinyvidx puts tinyvid, a set of very small video players for AVI, MP4,
+      WMV and MPEG files, in a window with a playlist and controls. It needs
+      Xlib only: no toolkit, and its font is built in.
+    </p>
+  </description>
+  <launchable type="desktop-id">tinyvidx.desktop</launchable>
+  <url type="homepage">https://github.com/realgraybox/tinyvidx</url>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Video</category>
+    <category>Player</category>
+  </categories>
+  <provides>
+    <binary>tinyvidx</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+</component>
