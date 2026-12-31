@@ -13,7 +13,7 @@ file, Xlib only: no toolkit, no Python, no fonts needed on the machine.
     -n   a new tinyvidx, even if one is running
     -d   print the settings as an rc file
 
-It needs tinyvid 1.1.0 or newer (its `-w`, `-c` and `-t`), beside tinyvidx or
+It needs tinyvid 1.2.0 or newer recommended (its `-w`, `-c` and `-t`), beside tinyvidx or
 in PATH; or set `engine` in the rc file.
 
 - The window starts at a fixed size, whatever the video's; the picture is
